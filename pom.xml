@@ -11,10 +11,10 @@
 	</parent>
 
 	<groupId>myGov</groupId>
-	<artifactId>com.myelections.core.election.master</artifactId>
+	<artifactId>com.myelections.core.election.partybasis</artifactId>
 	<packaging>war</packaging>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>com.myelections.core.election.master</name>
+	<name>com.myelections.core.election.partybasis</name>
 	<url>http://maven.apache.org</url>
 
 	<properties>
@@ -85,6 +85,6 @@
 			</plugin>
 		</plugins>
 
-		<finalName>com.myelections.core.election.master</finalName>
+		<finalName>com.myelections.core.election.partybasis</finalName>
 	</build>
 </project>

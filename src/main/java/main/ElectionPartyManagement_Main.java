@@ -12,18 +12,18 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
 
 @SpringBootApplication
-@EntityScan(basePackages = {"election_master_mgmt", "uom_mgmt", "common.utils"})
-@EnableJpaRepositories(basePackages = {"election_master_mgmt", "uom_mgmt", "common.utils"})
-@ComponentScan({"election_master_mgmt", "uom_mgmt", "common.utils"})
-public class ElectionsManagement_Main extends SpringBootServletInitializer {
+@EntityScan(basePackages = {"election_party_master_mgmt"})
+@EnableJpaRepositories(basePackages = {"election_party_master_mgmt"})
+@ComponentScan({"election_party_master_mgmt"})
+public class ElectionPartyManagement_Main extends SpringBootServletInitializer {
 	@Override
 	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
-		return application.sources(ElectionsManagement_Main.class);
+		return application.sources(ElectionPartyManagement_Main.class);
 	}
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		SpringApplication.run(ElectionsManagement_Main.class, args);
+		SpringApplication.run(ElectionPartyManagement_Main.class, args);
 	}
 
 	@Bean(name = "asyncExecutor")
